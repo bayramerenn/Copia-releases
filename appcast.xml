@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Copia</title>
+    <link>https://bayramerenn.github.io/Copia-releases/appcast.xml</link>
+    <description>Copia releases</description>
+    <language>en</language>
+    <!-- items -->
+  </channel>
+</rss>
