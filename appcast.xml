@@ -6,5 +6,15 @@
     <description>Copia releases</description>
     <language>en</language>
     <!-- items -->
+    <item>
+      <title>Copia 1.0.0</title>
+      <pubDate>Sat, 19 Dec 2026 22:46:34 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Add unit tests, Sparkle updates and a Developer ID release script</li><li>Use a one-color silhouette of the app icon in the menu bar</li><li>Replace the app icon with the metal &quot;C&quot; card design</li><li>Remove duplicate app icon files</li><li>Update README and CONTRIBUTING to match the current app</li><li>Show image cards from saved thumbnails; keep ⌘C off after Settings changes</li><li>Process captured clips off the main thread</li><li>Show an alert and quit when Copia cannot start</li><li>Record the leftover test login item in the wiki</li><li>Ask whether to open at login on first launch</li><li>Ask for Accessibility permission once per launch</li><li>Refuse to paste or copy a locked item that is not revealed</li><li>Warn when a locked item&#x27;s sealed file is missing</li><li>Stop losing images on lock and skip transient clipboard content</li><li>Remove the manual privacy toggle</li><li>Hide card contents while the screen is shared</li><li>Exclude the panel from screen sharing</li><li>Load cards page by page and show the item count</li><li>Show lock and reveal failures in the panel</li><li>Never replace an existing vault key</li><li>Scroll cards sideways with a mouse wheel</li><li>Stop wide images stealing drags and keep board chips visible</li><li>Fix card drags onto boards and widen the board strip</li><li>Make history deletion safe for pinned and board items</li><li>Back up every 6 hours and thin out older backups</li><li>Reorder boards with a custom drag gesture</li><li>Record owner-verified tests and deferred backup tests in the wiki</li><li>Skip backups when nothing changed since the last one</li><li>Back up locked items without Touch ID using escrow copies</li><li>Let boards be reordered by dragging their chips</li><li>Add password-encrypted iCloud backup and fix the Settings window</li><li>Require wiki status page update in pre-commit hook</li><li>Add project wiki, commit hook, skills and audit agents</li><li>Keep board items on retention cleanup and add card titles</li><li>Add Touch ID protected locked items, secure boards and app lock</li><li>Keep clipboard history forever by default</li><li>Fix search filtering/ordering and blob storage issues</li><li>Replace README screenshot with uncropped panel capture</li><li>Add panel screenshot to README</li><li>Add board editing (rename and recolor)</li></ul>]]></description>
+      <enclosure url="https://github.com/bayramerenn/Copia-releases/releases/download/v1.0.0/Copia-1.0.0.zip" sparkle:edSignature="RzTfnHlWNg4tjp6JDn5Bv6Dw9EcMYxceSLcMQUxrQGDyF2wtH6MxTuiio152xDYaBcIju/kEFmbjeK4WyxdmDA==" length="6134618" type="application/octet-stream"/>
+    </item>
+
   </channel>
 </rss>
