@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Copia 1.1.0</title>
+      <pubDate>Sat, 19 Dec 2026 23:37:56 GMT</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Remember the panel&#x27;s place and keep it on screen</li><li>Allow editing locked items, sealing the edit right away</li><li>Translate the wiki, skills and agents to English and rename them</li><li>Add installation steps to the README</li><li>Record the 1.0.0 release in the wiki</li></ul>]]></description>
+      <enclosure url="https://github.com/bayramerenn/Copia-releases/releases/download/v1.1.0/Copia-1.1.0.zip" sparkle:edSignature="Xg4LUO+e0aDQ0njx8nwlcoiluU+VElS3j8iZAGO99Phst2SX7K32H81dgk0iU4282SeKi5TBFrv1Z6muHEvaDA==" length="6160264" type="application/octet-stream"/>
+    </item>
+
+    <item>
       <title>Copia 1.0.0</title>
       <pubDate>Sat, 19 Dec 2026 22:46:34 GMT</pubDate>
       <sparkle:version>42</sparkle:version>
